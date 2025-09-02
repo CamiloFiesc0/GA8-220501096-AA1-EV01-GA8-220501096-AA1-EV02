@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Netbeans26\GA7-220501096-AA3-EV01\HelpinghandsV.01\target\CrudSpringBoot-0.0.1-SNAPSHOT.jar</jar>
+  <outfile>C:\Netbeans26\Proyecto final\Helpinghands.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir></chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\cfiesco\OneDrive - Bell Technologies S.A\Documentos\SENA\helpinghands\Imagenes\Helping_hands.ico</icon>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion>21.0</minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+</launch4jConfig>
